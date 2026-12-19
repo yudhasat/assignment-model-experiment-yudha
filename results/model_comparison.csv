@@ -1,0 +1,4 @@
+Pendekatan,Accuracy,Precision (positif),Recall (positif),F1 (positif),F1 macro,Jawaban tidak valid,Perlu training,Latency per ulasan (ms),Biaya per 1.000 ulasan (USD)
+TF-IDF + Logistic Regression,0.7636363636363637,0.6578947368421053,1.0,0.7936507936507936,0.7585275244849713,0,Ya,0.089,0.0
+Gemini zero-shot,1.0,1.0,1.0,1.0,1.0,0,Tidak,617.7,0.0417
+Gemini few-shot,1.0,1.0,1.0,1.0,1.0,0,Tidak,521.3,0.0693

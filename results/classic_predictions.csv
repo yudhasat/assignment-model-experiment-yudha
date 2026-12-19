@@ -1,0 +1,56 @@
+review_id,product_name,review_text,sentiment,prediction
+2,Case HP,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif
+3,Rice Cooker,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif
+5,Headset Bluetooth,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif
+14,Lampu LED,"Barang yang datang tidak sesuai dengan foto, kecewa berat.",negatif,negatif
+16,Sepatu Sneakers,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+17,Headset Bluetooth,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+18,Jaket Hoodie,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif
+22,Sepatu Sneakers,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif
+24,Kaos Polos,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+26,Botol Minum,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+31,Case HP,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,positif
+36,Rice Cooker,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+37,Lampu LED,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+43,Kemeja Flanel,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,positif
+46,Lampu LED,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+50,Charger Cepat,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+51,Powerbank,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif
+58,Rice Cooker,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+63,Kaos Polos,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+66,Blender Mini,Komplain tidak ditanggapi sama sekali oleh penjual.,negatif,negatif
+69,Charger Cepat,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif
+71,Botol Minum,Komplain tidak ditanggapi sama sekali oleh penjual.,negatif,negatif
+77,Tas Ransel,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+78,Botol Minum,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,positif
+82,Botol Minum,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,positif
+85,Kaos Polos,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+86,Lampu LED,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+87,Lampu LED,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif
+89,Case HP,"Harga worth it dengan kualitas yang didapat, sangat puas.",positif,positif
+99,Tas Ransel,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+100,Powerbank,"Kualitas premium dengan harga bersahabat, recommended!",positif,positif
+105,Sepatu Sneakers,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif
+106,Botol Minum,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif
+107,Tas Ransel,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif
+108,Kursi Lipat,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif
+113,Charger Cepat,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif
+115,Kemeja Flanel,Komplain tidak ditanggapi sama sekali oleh penjual.,negatif,negatif
+117,Kursi Lipat,"Harga worth it dengan kualitas yang didapat, sangat puas.",positif,positif
+124,Botol Minum,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif
+127,Sandal Jepit,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,positif
+131,Tas Ransel,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif
+135,Tas Ransel,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif
+139,Case HP,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+140,Jaket Hoodie,"Kualitas premium dengan harga bersahabat, recommended!",positif,positif
+156,Case HP,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,positif
+163,Jaket Hoodie,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+164,Kemeja Flanel,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+173,Tas Ransel,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+178,Lampu LED,"Kualitas premium dengan harga bersahabat, recommended!",positif,positif
+184,Headset Bluetooth,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,positif
+188,Kursi Lipat,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif
+189,Jaket Hoodie,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+191,Kemeja Flanel,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif
+195,Blender Mini,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif
+197,Charger Cepat,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif

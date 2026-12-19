@@ -1,0 +1,56 @@
+review_id,product_name,review_text,sentiment,prediction,model,temperature,raw_response,latency_ms,input_tokens,output_tokens,thinking_tokens
+2,Case HP,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif,gemini-3.5-flash-lite,0.0,positif,889.7,121,2,0
+3,Rice Cooker,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,818.3,123,2,0
+5,Headset Bluetooth,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,945.3,123,2,0
+14,Lampu LED,"Barang yang datang tidak sesuai dengan foto, kecewa berat.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,416.5,122,2,0
+16,Sepatu Sneakers,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,790.1,121,2,0
+17,Headset Bluetooth,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,735.9,121,2,0
+18,Jaket Hoodie,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif,gemini-3.5-flash-lite,0.0,positif,393.1,121,2,0
+22,Sepatu Sneakers,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif,gemini-3.5-flash-lite,0.0,positif,444.2,124,2,0
+24,Kaos Polos,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,590.8,125,2,0
+26,Botol Minum,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,377.0,121,2,0
+31,Case HP,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,433.0,122,2,0
+36,Rice Cooker,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,562.7,125,2,0
+37,Lampu LED,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,379.8,125,2,0
+43,Kemeja Flanel,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,407.1,122,2,0
+46,Lampu LED,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,688.8,121,2,0
+50,Charger Cepat,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,740.8,125,2,0
+51,Powerbank,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,579.4,120,2,0
+58,Rice Cooker,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,433.4,125,2,0
+63,Kaos Polos,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,758.8,121,2,0
+66,Blender Mini,Komplain tidak ditanggapi sama sekali oleh penjual.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,633.8,121,2,0
+69,Charger Cepat,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif,gemini-3.5-flash-lite,0.0,positif,436.4,124,2,0
+71,Botol Minum,Komplain tidak ditanggapi sama sekali oleh penjual.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,944.1,121,2,0
+77,Tas Ransel,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,434.5,121,2,0
+78,Botol Minum,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,742.7,122,2,0
+82,Botol Minum,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,640.1,122,2,0
+85,Kaos Polos,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,734.3,125,2,0
+86,Lampu LED,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,433.7,125,2,0
+87,Lampu LED,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif,gemini-3.5-flash-lite,0.0,positif,638.6,124,2,0
+89,Case HP,"Harga worth it dengan kualitas yang didapat, sangat puas.",positif,positif,gemini-3.5-flash-lite,0.0,positif,762.5,121,2,0
+99,Tas Ransel,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,410.9,125,2,0
+100,Powerbank,"Kualitas premium dengan harga bersahabat, recommended!",positif,positif,gemini-3.5-flash-lite,0.0,positif,1076.7,120,2,0
+105,Sepatu Sneakers,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,1296.7,120,2,0
+106,Botol Minum,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,1348.2,123,2,0
+107,Tas Ransel,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,472.1,120,2,0
+108,Kursi Lipat,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,636.0,120,2,0
+113,Charger Cepat,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,431.6,121,2,0
+115,Kemeja Flanel,Komplain tidak ditanggapi sama sekali oleh penjual.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,1050.4,121,2,0
+117,Kursi Lipat,"Harga worth it dengan kualitas yang didapat, sangat puas.",positif,positif,gemini-3.5-flash-lite,0.0,positif,843.9,121,2,0
+124,Botol Minum,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif,gemini-3.5-flash-lite,0.0,positif,535.0,121,2,0
+127,Sandal Jepit,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,431.9,122,2,0
+131,Tas Ransel,"Terima kasih seller, barangnya awet dan sesuai deskripsi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,742.4,123,2,0
+135,Tas Ransel,"Puas banget belanja disini, proses cepat dan barang aman.",positif,positif,gemini-3.5-flash-lite,0.0,positif,347.2,121,2,0
+139,Case HP,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,361.6,125,2,0
+140,Jaket Hoodie,"Kualitas premium dengan harga bersahabat, recommended!",positif,positif,gemini-3.5-flash-lite,0.0,positif,689.6,120,2,0
+156,Case HP,"Ukuran dan warna berbeda dari pesanan, sangat kecewa.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,435.7,122,2,0
+163,Jaket Hoodie,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,533.0,125,2,0
+164,Kemeja Flanel,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,432.2,125,2,0
+173,Tas Ransel,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,534.2,125,2,0
+178,Lampu LED,"Kualitas premium dengan harga bersahabat, recommended!",positif,positif,gemini-3.5-flash-lite,0.0,positif,434.8,120,2,0
+184,Headset Bluetooth,Respon penjual lambat dan terkesan tidak peduli komplain.,negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,646.1,125,2,0
+188,Kursi Lipat,"Sudah langganan di toko ini, kualitas selalu konsisten bagus.",positif,positif,gemini-3.5-flash-lite,0.0,positif,423.7,124,2,0
+189,Jaket Hoodie,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,379.9,125,2,0
+191,Kemeja Flanel,"Pelayanan ramah dan responsif, barang sampai lebih cepat dari estimasi.",positif,positif,gemini-3.5-flash-lite,0.0,positif,487.4,125,2,0
+195,Blender Mini,"Deskripsi produk menyesatkan, jauh dari kenyataan.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,607.0,120,2,0
+197,Charger Cepat,"Pengiriman lambat sekali, sudah dua minggu belum sampai.",negatif,negatif,gemini-3.5-flash-lite,0.0,negatif,601.8,121,2,0
